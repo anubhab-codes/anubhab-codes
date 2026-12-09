@@ -5,6 +5,7 @@
 **I build interactive machine learning you can touch.**
 
 [![AI Lab](https://img.shields.io/badge/Open%20the%20AI%20Lab-7c6cff?style=for-the-badge&logo=githubpages&logoColor=white)](https://anubhab-codes.github.io/ai-lab-hub/)
+[![Website](https://img.shields.io/badge/Website-anubhab--codes.github.io-b23a1e?style=for-the-badge&logo=githubpages&logoColor=white)](https://anubhab-codes.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-anubhab--codes-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anubhab-codes)
 
 </div>
@@ -58,6 +59,46 @@ step on screen. Calculator, Wikipedia, clock and text tools, a six-step cap, and
 
 *Why:* agents are more convincing when you can audit the loop.
 
+## All repositories
+
+**Machine learning & AI**
+
+- [ML Playground](https://github.com/anubhab-codes/ml-algorithms-playground) — 12 interactive demos
+- [Memory Chat](https://github.com/anubhab-codes/chatbot-with-memory) — a chatbot with persistent memory
+- [RAG Doc Chat](https://github.com/anubhab-codes/rag-doc-chat) — client-side retrieval with citations
+- [Agent Workbench](https://github.com/anubhab-codes/ai-agent-workbench) — a visible tool-using agent
+- [AI Lab](https://github.com/anubhab-codes/ai-lab-hub) — the hub that links them
+
+**Cloud & delivery**
+
+- [eigenbytes-devops-labs](https://github.com/anubhab-codes/eigenbytes-devops-labs) — hands-on labs for the EigenBytes DevOps Portal
+- [devops-e2e](https://github.com/anubhab-codes/devops-e2e) — end-to-end delivery pipeline
+- [argo-cd-demo](https://github.com/anubhab-codes/argo-cd-demo) — GitOps with Argo CD
+- [ci-training](https://github.com/anubhab-codes/ci-training) — CI training exercises
+- [cd-demo](https://github.com/anubhab-codes/cd-demo) — continuous delivery demo
+- [simple-devops-demo](https://github.com/anubhab-codes/simple-devops-demo) — minimal DevOps example
+- [pages-demo](https://github.com/anubhab-codes/pages-demo) — GitHub Pages demo
+
+**Identity & security**
+
+- [iiq-ssb](https://github.com/anubhab-codes/iiq-ssb) — SailPoint IdentityIQ SSB
+- [iiq-k8s-lab](https://github.com/anubhab-codes/iiq-k8s-lab) — IdentityIQ 8.5 on Kubernetes
+- [docker-iiq-setup](https://github.com/anubhab-codes/docker-iiq-setup) — Docker setup for IdentityIQ
+- [checkov-rbac-poc](https://github.com/anubhab-codes/checkov-rbac-poc) — RBAC policy-as-code with Checkov
+- [ai-security-architecture-as-code](https://github.com/anubhab-codes/ai-security-architecture-as-code) — AI security architecture as code
+
+**Code & experiments**
+
+- [ai-workspace](https://github.com/anubhab-codes/ai-workspace) — Python
+- [continuous-authentication](https://github.com/anubhab-codes/continuous-authentication) — Jupyter notebook
+- [dsa](https://github.com/anubhab-codes/dsa) — Java
+- [simplelibrary](https://github.com/anubhab-codes/simplelibrary) — TDD, acceptance tests and JMeter
+- [c-java-demo](https://github.com/anubhab-codes/c-java-demo) — Java
+- [my-awesome-bingo](https://github.com/anubhab-codes/my-awesome-bingo) — TypeScript
+- [eigenbytes-site](https://github.com/anubhab-codes/eigenbytes-site) — TypeScript
+- [notes](https://github.com/anubhab-codes/notes) — Python
+- [site](https://github.com/anubhab-codes/site) — HTML
+
 ## How I build
 
 - **Client-side first.** No backend and no API keys for the core demos. The apps are free to host,
@@ -77,6 +118,7 @@ step on screen. Calculator, Wikipedia, clock and text tools, a six-step cap, and
 
 ## Elsewhere
 
+- Website: [anubhab-codes.github.io](https://anubhab-codes.github.io/)
 - GitHub: [@anubhab-codes](https://github.com/anubhab-codes)
 - Live portfolio: [anubhab-codes.github.io/ai-lab-hub](https://anubhab-codes.github.io/ai-lab-hub/)
 
